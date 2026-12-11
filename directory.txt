@@ -1,0 +1,6 @@
+Customer Shopping Behavior 
+ |
+ ---> dataset.csv 
+ ---> app.py 
+ ---> main.ipynb 
+readme.md 
